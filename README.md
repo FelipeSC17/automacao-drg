@@ -69,6 +69,17 @@ flowchart LR
 - **Configurações:** credenciais, testes de conexão com o Oracle e com o site, iniciar com o Windows.
 - **Modo linha de comando** (`.bat`): contínuo, `--uma-vez` ou `--janela "dd/mm/aaaa hh:mm" "dd/mm/aaaa hh:mm"`.
 
+<p align="center"><img src="imagens/painel.png" width="860" alt="Painel: modo automático, próxima execução, etapas e log"></p>
+<p align="center"><sub>Painel: modo automático ligado, próxima execução e as 5 etapas do último ciclo concluídas.</sub></p>
+
+<p align="center"><img src="imagens/historico.png" width="860" alt="Histórico das planilhas geradas e enviadas"></p>
+<p align="center"><sub>Histórico: cada período de 12 h com as contagens e a confirmação do envio.</sub></p>
+
+<p align="center"><img src="imagens/modo-manual.png" width="860" alt="Modo manual"></p>
+<p align="center"><sub>Modo manual: gerar um período específico, enviar um arquivo pronto ou ajustar o ponto de partida.</sub></p>
+
+<sub>Telas capturadas de uma cópia de demonstração, sem credenciais, endereços da rede interna ou dados de pacientes.</sub>
+
 ## Estrutura (sem o código)
 
 ```
@@ -92,9 +103,8 @@ automacao_cli.py   mesmo motor, sem janela
 
 ## Como foi feito
 
-Desenvolvido por **Felipe Soares Cavalcante** durante o estágio em Redes e Infraestrutura,
-com **desenvolvimento assistido por IA** (Claude Code): eu mapeei o processo manual com a equipe,
-defini as regras, testei cada etapa contra as planilhas feitas à mão e cuidei da implantação no
-servidor. A IA acelerou a escrita do código.
+Desenvolvido por **Felipe Soares Cavalcante** durante o estágio em Redes e Infraestrutura:
+mapeei o processo manual com a equipe, defini as regras, testei cada etapa contra as planilhas
+feitas à mão e cuidei da implantação no servidor.
 
 <sub>Stack: Python 3.12 (32 bits, pelo driver ODBC do Oracle) · pyodbc · openpyxl · Selenium · CustomTkinter · PyInstaller · Windows Server</sub>
