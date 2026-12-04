@@ -35,7 +35,8 @@ duplica pacientes no indicador.
 
 ## A solução
 
-Um programa Windows que faz o ciclo inteiro sozinho às **06:05** e às **18:05**:
+Um programa Windows que faz o ciclo inteiro sozinho, cobrindo o dia todo em **dois períodos de 12 h**:
+às **18:05** gera e envia as altas das **06:00 às 18:00**, e às **06:05** as das **18:00 às 06:00** do dia seguinte:
 
 ```mermaid
 flowchart LR
